@@ -1,7 +1,8 @@
 const About = () => {
   return (
     <div>
-      About page
+      <h3>About us</h3>
+      We are nice people
     </div>
   )
 }
