@@ -1,3 +1,13 @@
+/* Hide the Netlify Free Plan badge */
+iframe#nl-badge-frame,
+iframe[src*="netlify"],
+a[href*="netlify.com"][style*="fixed"] {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
 .navbar {
   padding: .5rem;
   margin-block: .5rem
