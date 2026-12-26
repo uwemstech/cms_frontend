@@ -1,0 +1,12 @@
+.navbar {
+  padding: .5rem;
+  margin-block: .5rem
+}
+.nav-link {
+  margin-right: .5rem;
+  text-decoration: none;
+  color: #333;
+}
+.nav-link.active {
+  color: #03b;
+}
